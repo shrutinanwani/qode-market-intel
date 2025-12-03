@@ -1,0 +1,13 @@
+selenium
+webdriver-manager
+pandas
+pyarrow
+scikit-learn
+emoji
+matplotlib
+notebook
+python-dateutil
+tqdm
+requests
+beautifulsoup4
+lxml

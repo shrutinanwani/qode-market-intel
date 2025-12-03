@@ -1,0 +1,36 @@
+
+=== https://nitter.net ===> https://nitter.net/search?f=tweets&q=%23nifty50
+status: 429 len: 0
+saved html -> debug/nitter_nitter.net.html
+ selector 'div.timeline-item' -> 0 nodes
+ selector 'div.tweet' -> 0 nodes
+ selector 'div.tweet-box' -> 0 nodes
+ selector 'div.timeline > div' -> 0 nodes
+ selector 'article' -> 0 nodes
+ selector 'div.card' -> 0 nodes
+ page text head:
+ 
+
+=== https://nitter.pw ===> https://nitter.pw/search?f=tweets&q=%23nifty50
+ERROR: HTTPSConnectionPool(host='nitter.pw', port=443): Max retries exceeded with url: /search?f=tweets&q=%23nifty50 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1052ceaf0>: Failed to resolve 'nitter.pw' ([Errno 8] nodename nor servname provided, or not known)"))
+
+=== https://nitter.privacydev.net ===> https://nitter.privacydev.net/search?f=tweets&q=%23nifty50
+ERROR: HTTPSConnectionPool(host='nitter.privacydev.net', port=443): Max retries exceeded with url: /search?f=tweets&q=%23nifty50 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x1052ce940>: Failed to establish a new connection: [Errno 61] Connection refused'))
+
+=== https://nitter.ca ===> https://nitter.ca/search?f=tweets&q=%23nifty50
+status: 503 len: 20
+saved html -> debug/nitter_nitter.ca.html
+ selector 'div.timeline-item' -> 0 nodes
+ selector 'div.tweet' -> 0 nodes
+ selector 'div.tweet-box' -> 0 nodes
+ selector 'div.timeline > div' -> 0 nodes
+ selector 'article' -> 0 nodes
+ selector 'div.card' -> 0 nodes
+ page text head:
+ Site is unavailable.
+
+=== https://nitter.snopyta.org ===> https://nitter.snopyta.org/search?f=tweets&q=%23nifty50
+ERROR: HTTPSConnectionPool(host='nitter.snopyta.org', port=443): Max retries exceeded with url: /search?f=tweets&q=%23nifty50 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1052ce280>: Failed to resolve 'nitter.snopyta.org' ([Errno 8] nodename nor servname provided, or not known)"))
+
+=== https://nitter.eu.org ===> https://nitter.eu.org/search?f=tweets&q=%23nifty50
+ERROR: HTTPSConnectionPool(host='nitter.eu.org', port=443): Read timed out. (read timeout=15)

@@ -1,0 +1,5 @@
+Found data/processed/raw_tweets.parquet but it is empty.
+Using input file: data/processed/mock_tweets.parquet with 2000 rows
+After dedupe: 2000
+Built TF-IDF with shape: (2000, 129)
+Saved data/processed/final_output.parquet (rows: 2000)
